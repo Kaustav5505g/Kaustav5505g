@@ -1,5 +1,9 @@
 # Kaustav Paul
 
+**ML Engineer**
+
+*Where statistics meets language.*
+
 > Lab notes on systems, scientific computing, and ML tooling in Python, C, C++, and Java; scikit-learn, NumPy, Pandas, and Matplotlib; Linux/CLI with uv, pytest, and git.
 
 ---
@@ -28,9 +32,9 @@ Explains warning signs in SMS and WhatsApp messages and offers safer next steps 
 
 ## Open Source
 
-- **Biopython** — Submitted parser and numerical edge-case fixes spanning per-chain molecule-type inference, mmCIF parsing, and substitution-matrix shape handling.
+- **Biopython** — Submitted fixes for sequence/structure parsing and numerical edge cases, including per-chain molecule types, mmCIF parsing, and substitution-matrix shape handling.
 
-- **scikit-bio** — Improved UTF-8 handling in documentation scripts and contributed CIGAR-path validation for more reliable bioinformatics workflows.
+- **scikit-bio** — Contributed UTF-8 handling in documentation scripts and CIGAR-path validation work.
 
 ---
 
