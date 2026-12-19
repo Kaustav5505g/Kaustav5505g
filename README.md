@@ -4,7 +4,8 @@
 
 *Where statistics meets language.*
 
-> Lab notes on systems, scientific computing, and ML tooling in Python, C, C++, and Java; scikit-learn, NumPy, Pandas, and Matplotlib; Linux/CLI with uv, pytest, and git.
+> Lab notes on systems, scientific computing, and ML tooling.  
+> Python, C, C++, Java · scikit-learn, NumPy, Pandas, Matplotlib · Linux/CLI, uv, pytest, git
 
 ---
 
