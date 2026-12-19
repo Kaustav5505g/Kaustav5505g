@@ -41,11 +41,13 @@ user acts.
 
 ## Experience / Open Source
 
-- **Biopython** — Contributed fixes and performance improvements
-  for sequence and structure parsing, including per-chain
-  molecule-type inference and faster mmCIF parsing.
+- **Biopython** — Submitted parser and numerical edge-case
+  fixes, including per-chain molecule-type inference,
+  faster mmCIF parsing, and substitution-matrix shape
+  handling.
   [PR #5473](https://github.com/biopython/biopython/pull/5473) ·
-  [PR #5457](https://github.com/biopython/biopython/pull/5457)
+  [PR #5457](https://github.com/biopython/biopython/pull/5457) ·
+  [PR #5434](https://github.com/biopython/biopython/pull/5434)
 
 - **scikit-bio** — Improved UTF-8 handling in documentation
   scripts and contributed CIGAR-path validation for more
