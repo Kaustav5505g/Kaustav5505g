@@ -33,3 +33,15 @@ messages and offers safer next steps before a
 user acts.
 
 [Code](https://github.com/Kaustav5505g/Fraudora)
+
+---
+
+## Experience / Open Source
+
+- **Biopython** — Contributed fixes and performance improvements
+  for sequence and structure parsing, including per-chain
+  molecule-type inference and faster mmCIF parsing.
+
+- **scikit-bio** — Improved UTF-8 handling in documentation
+  scripts and contributed CIGAR-path validation for more
+  reliable bioinformatics workflows.
