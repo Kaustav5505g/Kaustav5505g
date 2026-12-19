@@ -16,7 +16,8 @@ Detects anomalous server telemetry with an
 Isolation Forest, then serves results
 through a Flask dashboard and JSON API.
 
-[Code](https://github.com/Kaustav5505g/log-sentinal)
+[Code](https://github.com/Kaustav5505g/log-sentinal) ·
+[Notes](https://github.com/Kaustav5505g/log-sentinal#readme)
 
 **vec-triage**
 
@@ -24,7 +25,8 @@ Turns support tickets and incident reports
 into triage labels using a lightweight TF-IDF
 and linear-classifier baseline.
 
-[Code](https://github.com/Kaustav5505g/vec-triage)
+[Code](https://github.com/Kaustav5505g/vec-triage) ·
+[Notes](https://github.com/Kaustav5505g/vec-triage#readme)
 
 **Fraudora**
 
@@ -32,7 +34,8 @@ Explains warning signs in SMS and WhatsApp
 messages and offers safer next steps before a
 user acts.
 
-[Code](https://github.com/Kaustav5505g/Fraudora)
+[Code](https://github.com/Kaustav5505g/Fraudora) ·
+[Demo](https://fraudora.vercel.app/)
 
 ---
 
@@ -41,7 +44,11 @@ user acts.
 - **Biopython** — Contributed fixes and performance improvements
   for sequence and structure parsing, including per-chain
   molecule-type inference and faster mmCIF parsing.
+  [PR #5473](https://github.com/biopython/biopython/pull/5473) ·
+  [PR #5457](https://github.com/biopython/biopython/pull/5457)
 
 - **scikit-bio** — Improved UTF-8 handling in documentation
   scripts and contributed CIGAR-path validation for more
   reliable bioinformatics workflows.
+  [PR #2750](https://github.com/scikit-bio/scikit-bio/pull/2750) ·
+  [PR #2763](https://github.com/scikit-bio/scikit-bio/pull/2763)
